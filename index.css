@@ -1,0 +1,234 @@
+
+body {
+  background-color: white;   /* sets background to black */
+  color: black;              /* makes text white for readability */
+  margin: 0px;                 /* remove default browser margin */
+  padding: 0;                /* remove default padding */
+  font-family: Georgia, sans-serif; /* optional: clean font */
+}
+
+h2 {
+  text-align: left;
+  font-size: 25px;
+  margin-left: 30px;
+}
+
+
+.header-bar {
+  position: static;                  /* keep header at top */
+  top: 0;
+  left: 0;
+  width: 100%;                      /* full width */
+  background-color: black; /* slightly transparent dark */
+  display: flex;                     /* left + right layout */
+  justify-content: space-between;    /* push left & right to edges */
+  align-items: center;               /* vertically center content */
+  padding: 8px 20px;                 /* internal spacing */
+  z-index: 1000;                     /* above everything */
+  box-sizing: border-box;            /* prevent padding affecting width */
+
+}
+
+.header-bar .left h1 {
+  margin: 0;                         /* remove default margin */
+  font-weight: normal;
+  font-size: 30px;
+  color: white;
+}
+
+.header-bar .right a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;                 /* space between links */
+  font-size: 21px;
+  font-family: Georgia;
+  font-style: bold;
+}
+
+.header-bar .right a:hover {
+  text-decoration: underline;
+}
+
+
+.hero {
+  background-image: url("노들섬.JPG");
+  background-size: cover;
+  background-position: center;
+  background-color: black;
+  height: 120vh;          /* full screen */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 40px;
+  margin: 0px
+}
+
+.hero h1 {
+  transform: translateY(-50px); /* move text up by 50px */
+}
+
+.quick-facts {
+  display: flex;        /* arrange image and list side by side */
+  align-items: left;  /* vertically align them */
+  gap: 10px;            /* space between image and list */
+  text-align: left;
+}
+
+.quick-facts img {
+  max-width: 150px;     /* keeps it a nice size */
+  margin: 30px; 
+  margin-top: 0px;       
+}
+
+.quick-facts ul li{
+  font-size: 20px;
+  font-family: Georgia;
+  font-weight: normal;
+ 
+}
+
+.about-me {
+  font-family: "Georgia", serif;  /* or a clean Google Font like Roboto */
+  font-size: 20px;                /* comfortable reading size */
+  line-height: 1.6;               /* more spacing between lines */
+  max-width: 1000px;               /* optional: limit width for readability */
+
+  font-family: Calibri;
+
+
+}
+
+.about-me h2 {
+  font-size: 28px;                /* bigger header */
+  margin-bottom: 5px;            /* space between header and first paragraph */
+  text-align: left;  
+  font-family: Georgia;
+
+}
+
+.about-me p {
+  margin-bottom: 15px;            /* spacing between paragraphs */
+  margin: 30px
+}
+
+.educationlist li{
+  font-family: "Georgia", serif;  /* or another font */
+  font-size: 20px;                /* adjust size */
+  color: black;                   /* text color */   
+  margin-bottom: 5px;
+
+}
+
+.work-experiences {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    text-align: center;
+    margin: 30px;
+}
+
+.work-item img {
+    max-width: 350px;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto; /* centers image in its cell */
+    transition: transform 0.3s ease;
+}
+
+.work-experiences .work-item p {
+    font-family: "Georgia", serif;
+    font-size: 18px;
+    font-weight: normal;
+    color: black;
+    margin-bottom: 10px;
+}
+
+/* Lightbox styling */
+.lightbox {
+    display: none;                  /* hidden by default */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+}
+
+.lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    border: 5px solid white;
+    border-radius: 10px;
+    box-shadow: 0 0 20px black;
+}
+
+.work-experiences .work-item {
+  margin: 0;
+  font-family: "Georgia", serif;
+  font-size: 18px;
+  font-weight: normal;
+  color: black;
+}
+
+
+p, ul, div {
+  margin-top: 10px;       /* remove extra space above details */
+  margin-bottom: 10px;
+}
+
+.hobbies {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 buttons per row */
+  gap: 50px; /* spacing between buttons */
+  max-width: 1450px; /* optional: keeps them from stretching too wide */
+  margin: 0px left; /* center the grid */ 
+  margin-left: 30px;
+}
+
+.hobbies button {
+  padding: 30px 50px;
+  background-color: lightgray;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.hobbies button:hover {
+  background-color: gray;
+  color: white;
+}
+
+.contacts {
+  font-size: 20px;
+  font-family: calibri;
+  margin: 30px;
+}
+
+.footer {
+    background-color: #333;      /* dark background */
+    color: white;                /* text color */
+    text-align: center;          /* center the text */
+    padding: 15px 0;             /* spacing */
+    font-size: 16px;
+    margin-top: 30px;            /* space above footer */
+}
+
+/* Optional: make it stick to bottom of page */
+body, html {
+    height: 100%;
+}
+
+body {
+    display: block;
+    flex-direction: column;
+}
+
+.footer {
+    margin-top: auto; /* pushes footer to bottom */
+}
