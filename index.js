@@ -1,17 +1,17 @@
-document.addEventListener("DOMContentLoaded", () => {
-  const workImages = document.querySelectorAll(".work-item img");
-  const lightbox = document.getElementById("lightbox");
-  const lightboxImg = lightbox.querySelector("img");
+// Select all images inside work items
+const workImages = document.querySelectorAll(".work-item img");
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = lightbox.querySelector("img");
 
-  workImages.forEach(img => {
-    img.addEventListener("click", () => {
-      lightbox.style.display = "flex";   // show lightbox
-      lightboxImg.src = img.src;         // set clicked image
-    });
+// Open lightbox on click
+workImages.forEach(img => {
+  img.addEventListener("click", () => {
+    lightbox.style.display = "flex";
+    lightboxImg.src = img.src;
   });
+});
 
-  // Click anywhere on overlay to close
-  lightbox.addEventListener("click", () => {
-    lightbox.style.display = "none";
-  });
+// Close lightbox on click
+lightbox.addEventListener("click", () => {
+  lightbox.style.display = "none";
 });
